@@ -151,6 +151,10 @@ NEWS_DEFAULT_LANGUAGE=en
 
 > **⚠️ Important**: Never commit your `.env` file. It's already in `.gitignore`.
 
+> **🧪 Testing**: For development and testing purposes, you can use this test API key: `014f6e9aa798410fbc1933908d7ba265`
+>
+> **Note**: The test key has limited usage and should only be used for development/testing. For production, get your own API key from [https://newsapi.org/](https://newsapi.org/)
+
 ### **4. iOS Setup (macOS only)**
 
 ```bash
